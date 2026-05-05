@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 560" width="460" height="560" role="img" aria-label="Portret placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1c22"/>
+      <stop offset="100%" stop-color="#0c0c0e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="70%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#c9a45c" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#c9a45c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="460" height="560" fill="url(#bg)"/>
+  <rect width="460" height="560" fill="url(#glow)"/>
+  <circle cx="230" cy="220" r="80" fill="none" stroke="#c9a45c" stroke-width="1.5" opacity="0.5"/>
+  <text x="230" y="240" text-anchor="middle"
+        font-family="'Cormorant Garamond', Georgia, serif"
+        font-size="64" font-weight="500" fill="#d6b372">RO</text>
+  <text x="230" y="380" text-anchor="middle"
+        font-family="'Inter', sans-serif"
+        font-size="14" font-weight="500" letter-spacing="3" fill="#a8a293">PORTRET</text>
+  <text x="230" y="402" text-anchor="middle"
+        font-family="'Inter', sans-serif"
+        font-size="11" letter-spacing="2" fill="#6f6c63">vervang door robert.jpg</text>
+</svg>
